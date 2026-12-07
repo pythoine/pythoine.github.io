@@ -1,21 +1,11 @@
 # Suite Pythoine Website
 
-The static public website for **Suite Pythoine**, presenting the standalone Pythoine applications and the optional Suite integration.
+The official website for **Suite Pythoine** — a family of focused desktop applications and an optional Suite for bringing them together.
 
-**Planned GitHub Pages URL:** https://brunonlinespace.github.io/pythoine-website/  
-**Website repository:** https://github.com/brunonlinespace/pythoine-website  
-**Suite source:** https://github.com/brunonlinespace/suite-pythoine
+**Website:** https://suite-pythoine.github.io/  
+**Suite source:** https://github.com/brunonlinespace/suite-pythoine  
+**GitHub publisher:** https://github.com/brunonlinespace/
 
-This is the complete existing Pythoine website, migrated from Neocities without a redesign. The website remains **HTML and CSS only**, with no JavaScript, build framework, dependencies or build step.
+This repository hosts the public-facing website, including an introduction to the Suite, its application catalogue, and links to the applications' source repositories.
 
-## Publish with GitHub Pages
-
-1. Create the repository `brunonlinespace/pythoine-website` (or use it if already created).
-2. Place this ZIP's contents in the repository **root** on its `main` branch; retain the `assets/` directory.
-3. In the repository, open **Settings → Pages**. Select **Deploy from a branch**, then choose **main** and **/(root)** and save.
-4. Once GitHub reports the Pages site is live, confirm both the homepage and `applications.html` work, including images and styling.
-5. **Only then** upload the two companion redirect HTML files to `pythoine.neocities.org` in place of the existing Neocities pages. Leave the GitHub-hosted assets on GitHub.
-
-The Neocities redirect pack is separate. Its pages use immediate HTML meta-refresh and visible fallback links, matching the established LinSpectacles migration method.
-
-The `brunonlinespace.neocities.org` footer copyright link is intentionally preserved.
+The website is built with **HTML and CSS only**. It requires no JavaScript, framework, dependencies, or build step.
