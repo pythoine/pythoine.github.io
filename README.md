@@ -2,7 +2,7 @@
 
 The official website for **Suite Pythoine** — a family of focused desktop applications and an optional Suite for bringing them together.
 
-**Website:** https://pythoine.github.io/  
+**Website:** https://pythoine.neocities.org/  
 **Repository:** https://github.com/pythoine/  
 **Publisher:** https://github.com/brunonlinespace/
 
